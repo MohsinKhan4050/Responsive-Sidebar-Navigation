@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.main_box {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url(https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=870);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+}
+
+.sidebar_menu {
+    position: fixed;
+    min-height: 100vh;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    transition: transform 0.5s ease;
+    transform: translateX(-210px);
+
+}
+
+.sidebar_menu .logo {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    text-align: center;
+    top: 0;
+}
+
+.sidebar_menu .logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 50px;
+}
+
+.sidebar_menu .menu {
+    position: absolute;
+    top: 80px;
+    width: 100%;
+
+}
+
+.sidebar_menu .menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.menu ul li {
+    border: 1px solid transparent;
+    margin: 6px 0;
+    padding: 10px 2px;
+    transition: 0.3s;
+}
+
+
+.menu ul li:hover {
+    border: 1px solid #fff;
+}
+
+.menu ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu ul li a i {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.sidebar_menu .social_media {
+    position: absolute;
+    bottom: 20px;
+    text-align: center;
+    width: 100%;
+
+}
+
+.social_media a i {
+    margin: 0 5px;
+    color: #fff;
+    font-size: 20px;
+}
+
+.social_media a i:hover {
+    transform: scale(1.2);
+}
+
+
+#close_menu {
+    font-size: 22px;
+    position: absolute;
+    right: 5px;
+    top: 15px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+#show_menu {
+    position: fixed;
+    left: 20px;
+    font-size: 22px;
+    color: #fff;
+    top: 15px;
+    cursor: pointer;
+
+}

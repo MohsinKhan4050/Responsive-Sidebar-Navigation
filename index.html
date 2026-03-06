@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Sidebar Navigation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="main_box">
+        <i class="fa-solid fa-bars" id="show_menu"></i>
+        <div class="sidebar_menu">
+            <i class="fa-solid fa-x" id="close_menu"></i>
+            <div class="logo">
+                <a href="#">NavBar</a>
+            </div>
+            <!-- ------ -->
+            <div class="menu">
+                <ul>
+                    <li><a href="#"><i class="fa-regular fa-chart-bar"></i>Dashboard</a></li>
+                    <li><a href="#"><i class="fa-solid fa-address-book"></i>Contact us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-book-skull"></i>Courses</a></li>
+                    <li><a href="#"><i class="fa-solid fa-blog"></i>Blog</a></li>
+                    <li><a href="#"><i class="fa-solid fa-circle-info"></i>About Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-anchor-lock"></i>Privacy</a></li>
+                    <li><a href="#"><i class="fa-solid fa-newspaper"></i>NewPaper</a></li>
+                    <li><a href="#"><i class="fa-brands fa-stubber"></i>Admissions</a></li>
+                </ul>
+            </div>
+
+
+            <div class="social_media">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const closeMenu = document.querySelector("#close_menu");
+        const showMenu = document.querySelector("#show_menu");
+        const sidebarMenu = document.querySelector(".sidebar_menu");
+
+        function closeSidebar() {
+            sidebarMenu.style.transform = "translateX(-101%)";
+            setTimeout(() => {
+                showMenu.style.display = "block";
+            }, 400)
+        }
+
+        function openSidebar() {
+            sidebarMenu.style.transform = "translateX(0)";
+            showMenu.style.display = "none";
+        }
+
+        closeMenu.addEventListener("click", closeSidebar);
+        showMenu.addEventListener("click", openSidebar);
+    </script>
+</body>
+
+</html>
